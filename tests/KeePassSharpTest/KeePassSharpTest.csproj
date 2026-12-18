@@ -19,4 +19,22 @@
     <ProjectReference Include="..\..\src\KeePassSharp\KeePassSharp.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <None Update="Samples\Database_AES_GZip.kdbx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="Samples\DatabaseFull.kdbx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="Samples\Database_AES_Uncompressed.kdbx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="Samples\Database_Chacha20_GZip.kdbx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="Samples\Database_Chacha20_Uncompressed.kdbx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
 </Project>
