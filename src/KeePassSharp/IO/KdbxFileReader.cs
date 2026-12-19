@@ -43,6 +43,7 @@ public sealed class KdbxFileReader : IDisposable {
         while (((FieldId)this.reader.ReadByte()) is FieldId id and not FieldId.EndOfHeader) {
             int size = this.reader.ReadInt32();
             byte[] value = this.reader.ReadBytes(size);
+
             fields.Add(id, value);
         }
 
